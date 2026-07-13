@@ -1,12 +1,10 @@
 epics-gateways:
   # for personal namespaces we don't have host network permission
   hostNetwork: false
-  # for the tutorials use the developer image - good for troubleshooting
-  image: ghcr.io/epics-containers/epics-gateways-developer:2025.7.4
   # developer image for debugging no longer needed - defaults to helm chart version
-  # image: ghcr.io/epics-containers/epics-gateways-developer:2026.3.18
+  image: ghcr.io/epics-containers/epics-gateways-developer:2026.3.18
 
   # use ixxdetector account for your beamline
-  securityContext:
-    runAsUser: REPLACE_WITH_ID
-    runAsGroup: REPLACE_WITH_ID
+  # securityContext:
+  #   runAsUser: REPLACE_WITH_ID
+  #   runAsGroup: REPLACE_WITH_ID
